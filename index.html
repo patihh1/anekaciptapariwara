@@ -1,0 +1,998 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Aneka Cipta Pariwara</title>
+
+    <link
+        href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700;800&display=swap"
+        rel="stylesheet"
+    >
+
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <!-- BACKGROUND -->
+    <div class="page-bg">
+        <div class="bg-orb orb-blue"></div>
+        <div class="bg-orb orb-orange"></div>
+        <div class="bg-orb orb-purple"></div>
+    </div>
+
+
+    <!-- NAVBAR -->
+    <header class="navbar">
+        <div class="nav-container">
+
+            <a href="#hero" class="logo">
+                <img
+                    src="logo web.png"
+                    alt="Logo Aneka Cipta Pariwara"
+                >
+            </a>
+
+
+            <input type="checkbox" id="menu-toggle">
+
+
+            <label for="menu-toggle" class="menu-btn">
+                <span></span>
+                <span></span>
+                <span></span>
+            </label>
+
+
+            <ul class="nav-menu">
+
+                <li>
+                    <a href="#hero">Beranda</a>
+                </li>
+
+                <li>
+                    <a href="#tentang">Tentang Kami</a>
+                </li>
+
+                <li>
+                    <a href="#layanan">Produk & Layanan</a>
+                </li>
+
+                <li>
+                    <a href="#kontak">Kontak</a>
+                </li>
+
+            </ul>
+
+        </div>
+    </header>
+
+
+    <!-- HERO -->
+    <section id="hero" class="hero">
+
+        <div class="hero-glass"></div>
+
+        <div class="container hero-content">
+
+            <div class="hero-badge">
+                <span class="badge-dot"></span>
+                Professional Advertising Agency
+            </div>
+
+
+            <h1>
+                Solusi Visual &
+                <span>Promosi Terpercaya</span>
+                Untuk Bisnis Anda
+            </h1>
+
+
+            <p>
+                Kami membantu meningkatkan brand awareness bisnis Anda melalui
+                berbagai media periklanan indoor maupun outdoor berkualitas tinggi.
+            </p>
+
+
+            <div class="hero-buttons">
+
+                <a href="#layanan" class="liquid-button primary-btn">
+                    <span>Lihat Layanan</span>
+                    <b>→</b>
+                </a>
+
+
+                <a href="#kontak" class="liquid-button secondary-btn">
+                    Hubungi Kami
+                </a>
+
+            </div>
+
+        </div>
+
+    </section>
+
+
+    <!-- TENTANG -->
+    <section id="tentang" class="about-section">
+
+        <div class="container">
+
+            <div class="section-heading">
+                <h2>
+                    Mengenal
+                    <span>Aneka Cipta Pariwara</span>
+                </h2>
+
+                <p>
+                    Solusi advertising dan promosi untuk membantu bisnis
+                    tampil lebih menarik dan mudah dikenal.
+                </p>
+
+            </div>
+
+
+            <div class="about-container">
+
+
+                <!-- VISI -->
+                <div class="glass-card about-card">
+
+                    <div class="card-icon">
+
+                        <svg
+                            width="32"
+                            height="32"
+                            viewBox="0 0 24 24"
+                            fill="none"
+                            stroke="currentColor"
+                            stroke-width="2"
+                        >
+                            <path d="M1 12s4-8 11-8 11 8 11 8-4 8-11 8-11-8-11-8z"></path>
+
+                            <circle
+                                cx="12"
+                                cy="12"
+                                r="3"
+                            ></circle>
+
+                        </svg>
+
+                    </div>
+
+
+                    <h3>VISI</h3>
+
+
+                    <p>
+                        Visi kami adalah menjadi perusahaan advertising yang
+                        dapat diandalkan dalam memenuhi berbagai kebutuhan visual
+                        dan promosi, dengan mengutamakan kualitas, kreativitas,
+                        dan kepuasan pelanggan.
+                    </p>
+
+                </div>
+
+
+                <!-- MISI -->
+                <div class="glass-card about-card">
+
+                    <div class="card-icon orange-icon">
+
+                        <svg
+                            width="32"
+                            height="32"
+                            viewBox="0 0 24 24"
+                            fill="none"
+                            stroke="currentColor"
+                            stroke-width="2"
+                        >
+
+                            <circle
+                                cx="12"
+                                cy="12"
+                                r="10"
+                            ></circle>
+
+                            <circle
+                                cx="12"
+                                cy="12"
+                                r="6"
+                            ></circle>
+
+                            <circle
+                                cx="12"
+                                cy="12"
+                                r="2"
+                            ></circle>
+
+                        </svg>
+
+                    </div>
+
+
+                    <h3>MISI</h3>
+
+
+                    <p>
+                        Kami berkomitmen untuk memberikan hasil advertising
+                        yang berkualitas dan sesuai kebutuhan setiap pelanggan.
+                        Kami terus mengembangkan layanan dan produk yang kreatif,
+                        fleksibel, serta mengikuti perkembangan dunia advertising.
+                    </p>
+
+                </div>
+
+            </div>
+
+        </div>
+
+    </section>
+
+
+    <!-- PRODUK -->
+    <section id="layanan" class="services-section">
+
+        <div class="container">
+
+            <div class="section-heading">
+                <h2>
+                    Produk &
+                    <span>Layanan Kami</span>
+                </h2>
+
+                <p>
+                    Pilih layanan yang Anda butuhkan untuk melihat
+                    informasi lebih lanjut.
+                </p>
+
+            </div>
+
+
+            <div class="services-grid">
+
+
+                <!-- BILLBOARD -->
+                <button
+                    class="glass-card service-card"
+                    onclick="openPopup(
+                        'Billboard',
+                        'Layanan pembuatan dan pemasangan billboard untuk kebutuhan promosi bisnis Anda.',
+                        'images/billboard.jpeg'
+                    )"
+                >
+
+                    <div class="service-icon">
+
+                        <svg
+                            viewBox="0 0 24 24"
+                            fill="none"
+                            stroke="currentColor"
+                            stroke-width="2"
+                        >
+
+                            <rect
+                                x="2"
+                                y="3"
+                                width="20"
+                                height="14"
+                                rx="2"
+                            ></rect>
+
+                            <line
+                                x1="8"
+                                y1="21"
+                                x2="16"
+                                y2="21"
+                            ></line>
+
+                            <line
+                                x1="12"
+                                y1="17"
+                                x2="12"
+                                y2="21"
+                            ></line>
+
+                        </svg>
+
+                    </div>
+
+                    <h3>BILLBOARD</h3>
+
+                    <span class="service-arrow">↗</span>
+
+                </button>
+
+
+                <!-- SIGNBOARD -->
+                <button
+                    class="glass-card service-card"
+                    onclick="openPopup(
+                        'Signboard',
+                        'Pembuatan signboard untuk identitas dan promosi bisnis Anda.',
+                        'images/signboard.jpeg'
+                    )"
+                >
+
+                    <div class="service-icon">
+
+                        <svg
+                            viewBox="0 0 24 24"
+                            fill="none"
+                            stroke="currentColor"
+                            stroke-width="2"
+                        >
+
+                            <rect
+                                x="4"
+                                y="4"
+                                width="16"
+                                height="16"
+                                rx="2"
+                            ></rect>
+
+                            <rect
+                                x="9"
+                                y="9"
+                                width="6"
+                                height="6"
+                            ></rect>
+
+                        </svg>
+
+                    </div>
+
+                    <h3>SIGNBOARD</h3>
+
+                    <span class="service-arrow">↗</span>
+
+                </button>
+
+
+                <!-- NEON BOX -->
+                <button
+                    class="glass-card service-card"
+                    onclick="openPopup(
+                        'Neon Box',
+                        'Pembuatan neon box dengan desain menarik dan profesional.',
+                        'images/neon box.jpeg'
+                    )"
+                >
+
+                    <div class="service-icon">
+
+                        <svg
+                            viewBox="0 0 24 24"
+                            fill="none"
+                            stroke="currentColor"
+                            stroke-width="2"
+                        >
+
+                            <path
+                                d="M12 2a7 7 0 0 0-7 7c0 2.38 1.19 4.47 3 5.74V17a1 1 0 0 0 1 1h6a1 1 0 0 0 1-1v-2.26c1.81-1.27 3-3.36 3-5.74a7 7 0 0 0-7-7z"
+                            ></path>
+
+                            <line
+                                x1="9"
+                                y1="21"
+                                x2="15"
+                                y2="21"
+                            ></line>
+
+                        </svg>
+
+                    </div>
+
+                    <h3>NEON BOX</h3>
+
+                    <span class="service-arrow">↗</span>
+
+                </button>
+
+
+                <!-- BANNER -->
+                <button
+                    class="glass-card service-card"
+                    onclick="openPopup(
+                        'Banner',
+                        'Pembuatan banner untuk promosi, acara, dan kebutuhan bisnis.',
+                        'images/banner.jpeg'
+                    )"
+                >
+
+                    <div class="service-icon">
+
+                        <svg
+                            viewBox="0 0 24 24"
+                            fill="none"
+                            stroke="currentColor"
+                            stroke-width="2"
+                        >
+
+                            <path
+                                d="M4 15s1-1 4-1 5 2 8 2 4-1 4-1V3s-1 1-4 1-5-2-8-2-4 1-4 1z"
+                            ></path>
+
+                            <line
+                                x1="4"
+                                y1="22"
+                                x2="4"
+                                y2="15"
+                            ></line>
+
+                        </svg>
+
+                    </div>
+
+                    <h3>BANNER</h3>
+
+                    <span class="service-arrow">↗</span>
+
+                </button>
+
+
+                <!-- UV PRINT -->
+                <button
+                    class="glass-card service-card"
+                    onclick="openPopup(
+                        'UV Print',
+                        'Layanan UV printing dengan hasil cetak berkualitas tinggi.',
+                        'images/UV print.jpeg'
+                    )"
+                >
+
+                    <div class="service-icon">
+
+                        <svg
+                            viewBox="0 0 24 24"
+                            fill="none"
+                            stroke="currentColor"
+                            stroke-width="2"
+                        >
+
+                            <polyline
+                                points="6 9 6 2 18 2 18 9"
+                            ></polyline>
+
+                            <path
+                                d="M6 18H4a2 2 0 0 1-2-2v-5a2 2 0 0 1 2-2h16a2 2 0 0 1 2 2v5a2 2 0 0 1-2 2h-2"
+                            ></path>
+
+                            <rect
+                                x="6"
+                                y="14"
+                                width="12"
+                                height="8"
+                            ></rect>
+
+                        </svg>
+
+                    </div>
+
+                    <h3>UV PRINT</h3>
+
+                    <span class="service-arrow">↗</span>
+
+                </button>
+
+
+                <!-- BALIHO -->
+                <button
+                    class="glass-card service-card"
+                    onclick="openPopup(
+                        'Baliho',
+                        'Pembuatan baliho untuk kebutuhan promosi berukuran besar.',
+                        'images/baliho.jpeg'
+                    )"
+                >
+
+                    <div class="service-icon">
+
+                        <svg
+                            viewBox="0 0 24 24"
+                            fill="none"
+                            stroke="currentColor"
+                            stroke-width="2"
+                        >
+
+                            <path
+                                d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"
+                            ></path>
+
+                            <polyline
+                                points="14 2 14 8 20 8"
+                            ></polyline>
+
+                        </svg>
+
+                    </div>
+
+                    <h3>BALIHO</h3>
+
+                    <span class="service-arrow">↗</span>
+
+                </button>
+
+
+                <!-- BACKDROP -->
+                <button
+                    class="glass-card service-card"
+                    onclick="openPopup(
+                        'Backdrop',
+                        'Pembuatan backdrop untuk acara, event, dan kebutuhan promosi.',
+                        'images/backdrop.jpeg'
+                    )"
+                >
+
+                    <div class="service-icon">
+
+                        <svg
+                            viewBox="0 0 24 24"
+                            fill="none"
+                            stroke="currentColor"
+                            stroke-width="2"
+                        >
+
+                            <rect
+                                x="3"
+                                y="3"
+                                width="18"
+                                height="18"
+                                rx="2"
+                            ></rect>
+
+                            <circle
+                                cx="8.5"
+                                cy="8.5"
+                                r="1.5"
+                            ></circle>
+
+                            <polyline
+                                points="21 15 16 10 5 21"
+                            ></polyline>
+
+                        </svg>
+
+                    </div>
+
+                    <h3>BACKDROP</h3>
+
+                    <span class="service-arrow">↗</span>
+
+                </button>
+
+
+                <!-- LETTER BOX -->
+                <button
+                    class="glass-card service-card"
+                    onclick="openPopup(
+                        'Letter Box',
+                        'Pembuatan letter box untuk identitas dan branding usaha.',
+                        'images/letterbox 2.jpeg'
+                    )"
+                >
+
+                    <div class="service-icon">
+
+                        <svg
+                            viewBox="0 0 24 24"
+                            fill="none"
+                            stroke="currentColor"
+                            stroke-width="2"
+                        >
+
+                            <path d="M6 20l6-16 6 16"></path>
+
+                            <line
+                                x1="8"
+                                y1="14"
+                                x2="16"
+                                y2="14"
+                            ></line>
+
+                            <line
+                                x1="4"
+                                y1="20"
+                                x2="20"
+                                y2="20"
+                            ></line>
+
+                        </svg>
+
+                    </div>
+
+                    <h3>LETTER BOX</h3>
+
+                    <span class="service-arrow">↗</span>
+
+                </button>
+
+
+                <!-- LETTER BOX UP -->
+                <button
+                    class="glass-card service-card"
+                    onclick="openPopup(
+                        'Letter Box Up',
+                        'Pembuatan letter box timbul dengan tampilan lebih menonjol.',
+                        'images/letter box up.jpeg'
+                    )"
+                >
+
+                    <div class="service-icon">
+
+                        <svg
+                            viewBox="0 0 24 24"
+                            fill="none"
+                            stroke="currentColor"
+                            stroke-width="2"
+                        >
+
+                            <path
+                                d="M21 16V8a2 2 0 0 0-1-1.73l-7-4a2 2 0 0 0-2 0l-7 4A2 2 0 0 0 3 8v8a2 2 0 0 0 1 1.73l7 4a2 2 0 0 0 2 0l7-4A2 2 0 0 0 21 16z"
+                            ></path>
+
+                        </svg>
+
+                    </div>
+
+                    <h3>LETTER BOX UP</h3>
+
+                    <span class="service-arrow">↗</span>
+
+                </button>
+
+
+                <!-- PRINTING -->
+                <button
+                    class="glass-card service-card"
+                    onclick="openPopup(
+                        'Indoor / Outdoor Printing',
+                        'Layanan printing untuk berbagai kebutuhan promosi indoor dan outdoor.',
+                        'images/indoor.jpeg'
+                    )"
+                >
+
+                    <div class="service-icon">
+
+                        <svg
+                            viewBox="0 0 24 24"
+                            fill="none"
+                            stroke="currentColor"
+                            stroke-width="2"
+                        >
+
+                            <path
+                                d="M3 9l9-7 9 7v11a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2z"
+                            ></path>
+
+                            <polyline
+                                points="9 22 9 12 15 12 15 22"
+                            ></polyline>
+
+                        </svg>
+
+                    </div>
+
+                    <h3>INDOOR/OUTDOOR PRINTING</h3>
+
+                    <span class="service-arrow">↗</span>
+
+                </button>
+
+            </div>
+
+        </div>
+
+    </section>
+
+
+    <!-- KONTAK -->
+    <section id="kontak" class="contact-section">
+
+        <div class="container">
+
+            <div class="section-heading">
+
+                <span class="section-small-title">
+                    
+                </span>
+
+                <h2>
+                    Mari Wujudkan
+                    <span>Ide Anda</span>
+                </h2>
+
+                <p>
+                    Hubungi kami untuk informasi produk dan layanan.
+                </p>
+
+            </div>
+
+
+            <div class="contact-container">
+
+                <div class="contact-info">
+
+
+                    <!-- WHATSAPP -->
+                    <a
+                        href="https://wa.me/6282172434284"
+                        target="_blank"
+                        class="glass-card info-item"
+                    >
+
+                        <img
+                            src="https://upload.wikimedia.org/wikipedia/commons/6/6b/WhatsApp.svg"
+                            alt="WhatsApp"
+                            class="contact-custom-icon"
+                        >
+
+                        <div>
+                            <small>WHATSAPP</small>
+                            <span>+62 821-7243-4284</span>
+                        </div>
+
+                        <b>↗</b>
+
+                    </a>
+
+
+                    <!-- INSTAGRAM -->
+                    <a
+                        href="https://www.instagram.com/anekaciptapariwara/"
+                        target="_blank"
+                        class="glass-card info-item"
+                    >
+
+                        <img
+                            src="https://upload.wikimedia.org/wikipedia/commons/e/e7/Instagram_logo_2016.svg"
+                            alt="Instagram"
+                            class="contact-custom-icon"
+                        >
+
+                        <div>
+                            <small>INSTAGRAM</small>
+                            <span>@anekaciptapariwara</span>
+                        </div>
+
+                        <b>↗</b>
+
+                    </a>
+
+
+                    <!-- EMAIL -->
+                    <a
+                        href="https://mail.google.com/mail/?view=cm&fs=1&to=aneka.periklanan@gmail.com"
+                        target="_blank"
+                        class="glass-card info-item"
+                    >
+
+                        <img
+                            src="Logo Email.svg"
+                            alt="Gmail"
+                            class="contact-custom-icon"
+                        >
+
+                        <div>
+                            <small>EMAIL</small>
+                            <span class="email">aneka.periklanan@gmail.com</span>
+                        </div>
+
+                        <b>↗</b>
+
+                    </a>
+
+                </div>
+
+            </div>
+
+        </div>
+
+    </section>
+
+
+    <!-- FOOTER -->
+    <footer class="footer">
+
+        <div class="container footer-container">
+
+            <div class="footer-brand">
+
+                <img
+                    src="logo web.png"
+                    alt="Aneka Cipta Pariwara"
+                >
+
+                <p>
+                    Solusi advertising dan promosi untuk berbagai kebutuhan
+                    bisnis Anda.
+                </p>
+
+            </div>
+
+
+            <div class="footer-location">
+
+                <span class="footer-label">
+                    LOKASI
+                </span>
+
+                <h3>
+                    Aneka Cipta Pariwara
+                </h3>
+
+                <p>
+                    Ruko Glory View 2, Blk. B No.12,
+                    Baloi Permai, Batam Kota, Batam City,
+                    Riau Islands 29463
+                </p>
+
+
+                <a
+                    href="https://maps.app.goo.gl/nVuTksjxg6Fs1MKQ9"
+                    target="_blank"
+                    class="footer-map-button"
+                >
+                    Buka Google Maps ↗
+                </a>
+
+            </div>
+
+        </div>
+
+
+        <div class="copyright">
+            © 2026 Aneka Cipta Pariwara. All Rights Reserved.
+        </div>
+
+    </footer>
+
+
+    <!-- POPUP -->
+    <div class="popup-overlay" id="popup">
+
+        <div class="popup-box">
+
+            <button
+                class="popup-close"
+                onclick="closePopup()"
+                aria-label="Tutup"
+            >
+                <span>×</span>
+            </button>
+
+
+            <div class="popup-image-container">
+
+                <div class="image-glow"></div>
+
+                <img
+                    id="popup-image"
+                    src=""
+                    alt="Produk"
+                >
+
+            </div>
+
+
+            <div class="popup-content">
+
+                <span class="popup-label">
+                    PRODUK & LAYANAN
+                </span>
+
+                <h2 id="popup-title"></h2>
+
+                <p id="popup-description"></p>
+
+
+                <a
+                    href="https://wa.me/6282172434284"
+                    target="_blank"
+                    class="liquid-button popup-button"
+                >
+                    <span>Hubungi Kami</span>
+                    <b>→</b>
+                </a>
+
+            </div>
+
+        </div>
+
+    </div>
+
+
+    <script>
+/* =========================================================
+   POPUP
+========================================================= */
+
+function openPopup(title, description, image) {
+    const popup = document.getElementById("popup");
+    const popupTitle = document.getElementById("popup-title");
+    const popupDescription = document.getElementById("popup-description");
+    const popupImage = document.getElementById("popup-image");
+
+    if (!popup) return;
+
+    popupTitle.textContent = title;
+    popupDescription.textContent = description;
+    popupImage.src = image;
+    popupImage.alt = title;
+
+    popup.classList.add("active");
+    document.body.style.overflow = "hidden";
+}
+
+function closePopup() {
+    const popup = document.getElementById("popup");
+    if (!popup) return;
+
+    popup.classList.remove("active");
+    document.body.style.overflow = "auto";
+}
+
+
+/* =========================================================
+   POPUP BACKGROUND CLICK
+========================================================= */
+
+const popup = document.getElementById("popup");
+
+if (popup) {
+    popup.addEventListener("click", function (event) {
+        if (event.target === popup) {
+            closePopup();
+        }
+    });
+}
+
+
+/* =========================================================
+   ESCAPE
+========================================================= */
+
+document.addEventListener("keydown", function (event) {
+    if (event.key === "Escape") {
+        closePopup();
+    }
+});
+
+
+/* =========================================================
+   NAVBAR
+========================================================= */
+
+const navLinks = document.querySelectorAll(".nav-menu a");
+const menuToggle = document.getElementById("menu-toggle");
+
+navLinks.forEach(function (link) {
+    link.addEventListener("click", function () {
+        if (menuToggle) {
+            menuToggle.checked = false;
+        }
+    });
+});
+
+
+/* =========================================================
+   LIQUID GLASS DRAG
+   HANYA UNTUK TOMBOL X
+
+   Klik biasa = closePopup()
+   Tarik = tombol melar
+========================================================= */
+
+/* =========================================================
+   LIQUID GLASS BUTTON X
+   Klik = CLOSE
+   Drag = LIQUID
+========================================================= */
+
+
+</script>
+
+</body>
+</html>
